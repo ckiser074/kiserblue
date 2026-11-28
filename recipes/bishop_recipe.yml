@@ -31,7 +31,7 @@ modules:
         - bat
         - btrfs-assistant
         - btrfs-progs
-        - cockpitt
+        - cockpit
         - duf
         - fd-find
         - iftop
